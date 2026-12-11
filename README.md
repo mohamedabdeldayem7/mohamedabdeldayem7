@@ -27,7 +27,7 @@ I am a **Software Engineer** specializing in Full-Stack Web Development and Gene
 - 🏆 **Algorithmic Core:** Solved **750+** problems on Codeforces, giving me a solid foundation in Data Structures, Algorithms, and extreme edge-case handling.
 - 🏗️ **System Architecture:** Deeply invested in **Clean Architecture**, **Domain-Driven Design (DDD)**, Object-Oriented Programming (OOP), and high-performance multithreading.
 - 🤖 **Generative AI Integration:** Experienced in Prompt Engineering, LLM Fine-Tuning, and building advanced **RAG (Retrieval-Augmented Generation)** pipelines.
-- 🌍 **Location:** Minya, Egypt | Open to remote and on-site opportunities globally.
+- 🌍 **Location:** Cairo, Egypt | Open to remote and on-site opportunities globally.
 
 ---
 
